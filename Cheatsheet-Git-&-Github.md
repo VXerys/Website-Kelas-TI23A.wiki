@@ -1,71 +1,68 @@
-1. **Konfigurasi Awal**
-   - Mengatur identitas pengguna:
-     ```bash
-     git config --global user.name "Nama Anda"
-     git config --global user.email "emailanda@example.com"
-     ```
+### Cheatsheet Git dan GitHub
 
-2. **Membuat Repository**
-   - Inisialisasi repository baru:
-     ```bash
-     git init
-     ```
-   - Kloning repository yang sudah ada:
-     ```bash
-     git clone url_repository
-     ```
+#### Konfigurasi Awal
+- **Mengatur Identitas Pengguna**
+  ```
+  git config --global user.name "Nama Anda"
+  git config --global user.email "emailanda@example.com"
+  ```
 
-3. **Pekerjaan Sehari-hari**
-   - Menambahkan file ke staging area:
-     ```bash
-     git add nama_file
-     ```
-   - Commit perubahan:
-     ```bash
-     git commit -m "pesan commit"
-     ```
-   - Melihat status perubahan:
-     ```bash
-     git status
-     ```
-   - Melihat log commit:
-     ```bash
-     git log
-     ```
+#### Membuat dan Mengelola Repositori
+- **Membuat Repositori Baru**
+  ```
+  git init
+  ```
+- **Kloning Repositori**
+  ```
+  git clone <url-repositori>
+  ```
 
-4. **Branching dan Merging**
-   - Membuat branch baru:
-     ```bash
-     git branch nama_branch
-     ```
-   - Berpindah ke branch lain:
-     ```bash
-     git checkout nama_branch
-     ```
-   - Menggabungkan branch ke branch aktif:
-     ```bash
-     git merge nama_branch
-     ```
+#### Perubahan dan Commit
+- **Menambahkan Perubahan ke Staging Area**
+  ```
+  git add <nama-file>
+  git add .
+  ```
+- **Melakukan Commit Perubahan**
+  ```
+  git commit -m "pesan commit"
+  ```
 
-5. **Bekerja dengan Remote**
-   - Menambahkan remote repository:
-     ```bash
-     git remote add origin url_remote_repository
-     ```
-   - Melihat semua remote:
-     ```bash
-     git remote -v
-     ```
-   - Push ke remote repository:
-     ```bash
-     git push origin nama_branch
-     ```
-   - Pull dari remote repository:
-     ```bash
-     git pull origin nama_branch
-     ```
+#### Bekerja dengan Branch
+- **Membuat Branch Baru**
+  ```
+  git branch <nama-branch>
+  ```
+- **Berpindah ke Branch Lain**
+  ```
+  git checkout <nama-branch>
+  ```
 
-**GitHub Cheatsheet**
+#### Menggabungkan Perubahan
+- **Merge Branch**
+  ```
+  git merge <nama-branch>
+  ```
+
+#### Memperbarui dan Menarik Perubahan
+- **Menarik Perubahan dari Remote Repository**
+  ```
+  git pull
+  ```
+- **Memperbarui Remote Repository dengan Lokal**
+  ```
+  git push
+  ```
+
+#### Lainnya
+- **Melihat Status Repositori**
+  ```
+  git status
+  ```
+- **Melihat Riwayat Commit**
+  ```
+  git log
+  ``` 
 
 1. **Membuat Repository di GitHub**
    - Pergi ke GitHub.com dan buat repository baru melalui antarmuka web.
@@ -95,3 +92,76 @@
      - Daftar
      ```
 
+#### Menangani Perubahan
+- **Melihat Perubahan yang Belum Ditambahkan**
+  ```
+  git diff
+  ```
+- **Melihat Perubahan yang Sudah Ditambahkan tapi Belum Di-commit**
+  ```
+  git diff --staged
+  ```
+
+#### Memperbaiki Kesalahan
+- **Membatalkan Perubahan yang Belum Ditambahkan**
+  ```
+  git checkout -- <nama-file>
+  ```
+- **Membatalkan Perubahan yang Sudah Ditambahkan**
+  ```
+  git reset <nama-file>
+  ```
+
+#### Bekerja dengan Remote Repository
+- **Menambahkan Remote Repository**
+  ```
+  git remote add <nama-remote> <url-remote>
+  ```
+- **Melihat Daftar Remote**
+  ```
+  git remote -v
+  ```
+
+#### Branching dan Merging Lanjutan
+- **Rebase Branch**
+  ```
+  git rebase <nama-branch>
+  ```
+- **Menghapus Branch**
+  ```
+  git branch -d <nama-branch>
+  ```
+
+#### Tagging
+- **Membuat Tag**
+  ```
+  git tag <nama-tag>
+  ```
+
+#### Log Lanjutan
+- **Melihat Log dengan Format Tertentu**
+  ```
+  git log --pretty=oneline
+  ```
+- **Melihat Log dengan Batas Waktu**
+  ```
+  git log --since=2.weeks
+  ```
+
+### Tips Git dan GitHub
+
+1. **Commit Sering dan Logis**: Lakukan commit kecil dan sering daripada commit besar yang jarang. Hal ini membantu dalam pelacakan perubahan dan memudahkan dalam menangani konflik.
+
+2. **Pesan Commit yang Jelas**: Tuliskan pesan commit yang jelas dan deskriptif sehingga orang lain (atau Anda di masa depan) dapat mengerti perubahan yang dilakukan tanpa harus melihat kode yang diubah.
+
+3. **Gunakan Branching**: Gunakan branching untuk mengelola fitur baru, perbaikan bug, atau percobaan. Ini memastikan bahwa branch utama selalu dalam keadaan stabil.
+
+4. **Review Code sebelum Merge**: Lakukan review terhadap code dan pastikan semua test berjalan dengan baik sebelum melakukan merge ke branch utama.
+
+5. **Pelajari dan Gunakan `.gitignore`**: Gunakan file `.gitignore` untuk mencegah file yang tidak perlu (seperti log, file sistem, file konfigurasi pribadi) masuk ke dalam repositori.
+
+6. **Backup Regular**: Meskipun GitHub adalah tempat penyimpanan yang aman, penting untuk memiliki backup lokal atau di layanan cloud lain untuk menghindari kehilangan data.
+
+7. **Manfaatkan Fitur GitHub**: Gunakan fitur-fitur GitHub seperti pull requests, issues, dan actions untuk memaksimalkan kolaborasi dan otomatisasi dalam proyek Anda.
+
+8. **Tetap Update dengan Best Practices**: Git dan GitHub terus berkembang, jadi penting untuk tetap update dengan best practices dan fitur terbaru.
